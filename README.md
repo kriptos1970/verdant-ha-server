@@ -66,3 +66,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 Per eseguire l'API fuori da Home Assistant occorrono le dipendenze elencate in `app/requirements.txt` e le variabili `VERDANT_TOKEN`, `VERDANT_DATA_DIR` e `VERDANT_PORT`.
+
+## Licenza
+
+Distribuito con licenza [MIT](LICENSE). Copyright © 2026 Maurizio Antonio Sicoli.
